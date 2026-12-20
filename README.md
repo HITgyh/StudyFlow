@@ -8,6 +8,14 @@ StudyFlow 是一款本地优先的个人学习记录与统计应用，支持学�
 
 个人使用时，请将学习工作目录和导出包保存在仓库外。构建产物留在本机，可用下方命令重新生成。
 
+## 下载安装
+
+[下载 StudyFlow 1.0 DMG](https://github.com/HITgyh/StudyFlow/raw/refs/heads/main/installers/StudyFlow-1.0-macOS-arm64.dmg) · [SHA-256 校验值](installers/StudyFlow-1.0-macOS-arm64.dmg.sha256)
+
+适用于 Apple Silicon 和 macOS 14 及以上。打开 DMG，将 StudyFlow.app 拖入 Applications，复制完成后推出磁盘映像，再从「应用程序」启动。此个人版使用临时签名，未经 Apple 公证，从网络下载后 macOS 可能会阻止打开。
+
+重新打包时，先运行 `bash check.sh --release`，再运行 `bash package-dmg.sh`。脚本会挂载并验证映像，在 installers 目录生成 DMG 和校验文件。
+
 ## 构建和测试
 
 用 Xcode 打开 StudyFlow.xcodeproj，选择 StudyFlow 并运行。也可以使用 Command Line Tools 在仓库根目录执行以下命令。
